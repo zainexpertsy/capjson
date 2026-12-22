@@ -2,14 +2,14 @@
   {
     "appName": "CapCut",
     "packageName": "com.lemon.lvoverseas",
-    "versionCode": 18800201,
-    "updateUrl": "https://t.me/yourchannel",
-    "title": "Test Update",
-    "description": "JSON link test — ye popup aapke GitHub JSON se aaya hai.",
+    "versionCode": 18800200,
+    "updateUrl": "",
+    "title": "",
+    "description": "",
     "isForce": false,
     "isExpired": false,
     "expiryDate": "2030-12-31",
-    "closeButtonText": "Cancel",
-    "updateButtonText": "Update Now"
+    "closeButtonText": "",
+    "updateButtonText": ""
   }
 ]
